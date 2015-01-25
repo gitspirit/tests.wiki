@@ -1,0 +1,1 @@
+LWS - Line Weighted Score - is a simple yet effective approach to indexing the keywords in a job posting or CV.
