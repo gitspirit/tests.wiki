@@ -63,10 +63,10 @@ When the matcher runs it finds John's and Sara's CVs and combines their scores w
 For John:
 javascript : 1 * 1 = 1 (both the CV and job advert have max 1 for javascript)
 angular, nodejs, mongo : 0
-html, css : 0.5 * 0.67 = 0.36, since there are two matching words, * 2 = 0.72
+html, css : (0.5 * 0.67) + (0.5 * 0.67) = 0.67 (two words match)
 photoshop : 0.25 * 0.33 = 0.08
 
-Total: 1.8
+Total: 1.75
 
 ---
 
@@ -75,7 +75,7 @@ photoshop : 1 * 0.33 = 0.33
 powerpoint : 0
 paint : 0
 gimp : 0.5 * 0.33 = 0.17
-html, css : (2 * 0.33) * 0.67 = 0.44
+html, css : (0.33 * 0.67) + (0.33 * 0.67) = 0.44
 javascript : 0.17 * 1 = 0.17
 
 Total: 1.11
