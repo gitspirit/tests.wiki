@@ -11,10 +11,10 @@ Imagine John is a web developer and is looking for a job with the preferences th
 
 In his CV John puts his skills on separate lines like this:
 
-javascript, angularjs
-javascript, nodejs, mongo
-html, css
-photoshop
+javascript, angularjs  
+javascript, nodejs, mongo  
+html, css  
+photoshop  
 
 Words in the first line - javascript, angularjs - each get the score of 1, by the formula (Number of lines from the bottom / Total lines) : 4/4 = 1
 
