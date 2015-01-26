@@ -2,7 +2,8 @@ LWS - Line Weighted Score - is a simple yet effective approach to indexing the k
 
 * words on the same line have equal score
 * words down the lines have lower score
-* each word appears once and gets the highest of the its occurrences score
+* when a word appears several times it gets the highest score of all the occurrences
+* there can not be more than 3 words on one line 
 * matching words multiply its scores
 
 ---
